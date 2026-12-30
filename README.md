@@ -1,13 +1,13 @@
 # Homeline
 
+> **Part of Ownline Labs** — *Local-first apps you actually own.*
+
 **[View Full-Screen Screenshot Gallery](https://jackberrycarter.github.io/homeline/)**
 
 A privacy-first Alexa replacement and interactive live-wallpaper Home Assistant
 dashboard — combining local wake word detection, GPU speech-to-text with
 automatic failover, local neural text-to-speech, a multi-theme live-wallpaper
 HUD, a phone shopping-list PWA, and Linux desktop telemetry.
-
-*(Companion to [Cashline](https://github.com/jackberrycarter/cashline), [Lifeline](https://github.com/jackberrycarter/lifeline), [Playline](https://github.com/jackberrycarter/playline), and [Streamline](https://github.com/jackberrycarter/streamline).)*
 
 ## Why this exists
 
@@ -107,6 +107,18 @@ or simple top-of-file constants. Start with whichever module you need:
   shopping list app.
 - Run `telemetry/publish.py` as a user systemd service on a Linux desktop to
   stream live CPU/GPU metrics into Home Assistant.
+
+## The Ownline Labs Suite
+
+Local-first, self-hosted apps built to run on hardware you own — no subscriptions, no cloud lock-in.
+
+| App | Domain | What it does |
+|---|---|---|
+| **[Cashline](https://github.com/jackberrycarter/cashline)** | Money | Household cash-flow register, envelope budget, bank sync & AI Coach |
+| **[Lifeline](https://github.com/jackberrycarter/lifeline)** | Health | Nutrition, weight & workout tracker with label scanning & AI Coach |
+| **Homeline** *(this app)* | Home | Home Assistant live-wallpaper dashboard & local private voice stack |
+| **[Streamline](https://github.com/jackberrycarter/streamline)** | Media | Self-managing Plex media autopilot, curation & safe space reclaimer |
+| **[Playline](https://github.com/jackberrycarter/playline)** | Gaming | PlayStation playtime tracker, trophy face-offs & squad leaderboard |
 
 ## License
 
