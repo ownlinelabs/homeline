@@ -2,7 +2,7 @@
 
 > **Part of [Ownline Labs](https://github.com/ownlinelabs)** — *Local-first apps you actually own.*
 
-**[View Full-Screen Screenshot Gallery](https://jackberrycarter.github.io/homeline/)**
+**[View Full-Screen Screenshot Gallery](https://ownlinelabs.github.io/homeline/)**
 
 A privacy-first Alexa replacement and interactive live-wallpaper Home Assistant
 dashboard — combining local wake word detection, GPU speech-to-text with
@@ -114,11 +114,11 @@ Local-first, self-hosted apps built to run on hardware you own — no subscripti
 
 | App | Domain | What it does |
 |---|---|---|
-| **[Cashline](https://github.com/jackberrycarter/cashline)** | Money | Household cash-flow register, envelope budget, bank sync & AI Coach |
-| **[Lifeline](https://github.com/jackberrycarter/lifeline)** | Health | Nutrition, weight & workout tracker with label scanning & AI Coach |
+| **[Cashline](https://github.com/ownlinelabs/cashline)** | Money | Household cash-flow register, envelope budget, bank sync & AI Coach |
+| **[Lifeline](https://github.com/ownlinelabs/lifeline)** | Health | Nutrition, weight & workout tracker with label scanning & AI Coach |
 | **Homeline** *(this app)* | Home | Home Assistant live-wallpaper dashboard & local private voice stack |
-| **[Streamline](https://github.com/jackberrycarter/streamline)** | Media | Self-managing Plex media autopilot, curation & safe space reclaimer |
-| **[Playline](https://github.com/jackberrycarter/playline)** | Gaming | PlayStation playtime tracker, trophy face-offs & squad leaderboard |
+| **[Streamline](https://github.com/ownlinelabs/streamline)** | Media | Self-managing Plex media autopilot, curation & safe space reclaimer |
+| **[Playline](https://github.com/ownlinelabs/playline)** | Gaming | PlayStation playtime tracker, trophy face-offs & squad leaderboard |
 
 ## License
 
