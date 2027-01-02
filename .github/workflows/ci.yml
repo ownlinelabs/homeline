@@ -26,5 +26,8 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: messages-bridge/go.mod
+      - name: Checkout mautrix/gmessages dependency
+        working-directory: .
+        run: git clone --depth 1 https://github.com/mautrix/gmessages.git gmessages-ref
       - name: Vet Go messages bridge
         run: go vet ./...
